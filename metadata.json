@@ -1,0 +1,9 @@
+{
+  "name": "AI Tutor Recap & Slides",
+  "description": "Una aplicación avanzada para grabar tutorías de Google Meet, generar resúmenes inteligentes en español y crear presentaciones didácticas visuales automáticamente usando Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "display-capture"
+  ]
+}
